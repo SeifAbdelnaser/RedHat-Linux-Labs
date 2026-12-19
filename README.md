@@ -11,3 +11,4 @@ Welcome to my coursework documentation repository.
 * 📁 [Lab 08 - Network Configuration and Package Management](Lab08)
 * 📁 [Lab 09 - Job Scheduling, Tuned, and Firewalld](./Lab09/)
 * 📁 [Lab 10 - Bash Scripting Essentials](./Lab10/)
+* 📁 [Lab 11 - Bash Control Flow & File Archiving](./Lab11/)
