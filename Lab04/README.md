@@ -42,11 +42,17 @@ Admin" and change the login name to lead_admin.
 `sudo usermod -c "Senior System Admin" -l lead_admin sysadmin1`
 
 2- Add Secondary Group: Add sysadmin2 to devops_interns as a secondary group.
-`sudo usermod -aG devops_interns sysadmin`
+`sudo usermod -aG devops_interns sysadmin2`
 
-3- Assign sysadmin3 to the sysadmins group using the -G option (Note the
-effect on existing secondary memberships)
+3- Set sysadmins as the primary group for sysadmin3, using the -g option.
 `sudo usermod -g sysadmins sysadmin3`
+
+Why -g and not -G: `-g` changes the user's primary group, the one recorded in
+/etc/passwd and used for new files the user creates. `-G` sets the list of
+supplementary groups and replaces it, so any existing membership is dropped
+unless it is combined with `-a` (`-aG`, which appends). To change a primary
+group, `-g` is the correct flag; the command in this step was right and the
+step text was wrong.
 
 4- Remove sysadmin2 from the devops_interns group without deleting
 the user or the group.
