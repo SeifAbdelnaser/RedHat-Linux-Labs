@@ -1,4 +1,3 @@
-  GNU nano 8.1                                                     Lab05/README.md                                                               
 # RedHat-Linux-Labs
 
 ## Lab 06 - Control Service & Logging Operation
