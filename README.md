@@ -33,6 +33,10 @@ Hands-on Red Hat Enterprise Linux labs I worked through on a RHEL 10 virtual mac
 
 - Labs 01–03 covered installation, filesystem layout and basic navigation, and are not documented here.
 
+## More of my work
+
+[Cloud-Native Infrastructure on Microsoft Azure](https://github.com/SeifAbdelnaser/Cloud-Native-Infrastructure-on-Microsoft-Azure-Final-Graduation-Project) - Windows Server 2022 and Ubuntu Server on Azure with Active Directory, Nginx reverse proxy, Docker, Samba file services and automated backups.
+
 ## License
 
 MIT
