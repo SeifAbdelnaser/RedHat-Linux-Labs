@@ -21,7 +21,7 @@
 `crontab -e`   `30 9 * * * uptime >> /tmp/q4.log`
 
 3- Schedule a cron job to run at 14:00 every Monday and Friday that appends whoami to `/tmp/q5.log`
-`crontb -e`    `0 14 * * 1,5 whoami >> /tmp/q5.log`
+`crontab -e`    `0 14 * * 1,5 whoami >> /tmp/q5.log`
 
 ![Task 2 Output](../assets/Lab09/task2.png)
 
