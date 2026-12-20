@@ -1,3 +1,7 @@
+# RedHat-Linux-Labs
+
+## Lab 07 - Linux Process Control and SSH
+
 ### Part 1: Process Signals & State Transitions
 
 1- Start Background Process `sleep infinity &`
