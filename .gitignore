@@ -1,0 +1,14 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap and backup files
+*.swp
+*.swo
+*.swn
+*~
+
+# Editor and IDE settings
+.vscode/
+.idea/
