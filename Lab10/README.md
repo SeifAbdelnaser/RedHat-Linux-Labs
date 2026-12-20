@@ -1,6 +1,6 @@
 # RedHat-Linux-Labs
 
-## Lab 11 - Bash Scripting Essentials
+## Lab 10 - Bash Scripting Essentials
 
 Task 1: Basic Shell Scripts
 
